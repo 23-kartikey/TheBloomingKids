@@ -1,6 +1,7 @@
 package com.karti.the_blooming_kids.entity;
 
 import com.karti.the_blooming_kids.enums.Grade;
+import com.karti.the_blooming_kids.enums.House;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -15,7 +16,7 @@ public class Student {
     private String name;
     private int rollNo;
     private Grade standard;
-//    private House house;
+    private House house;
     private String Email;
     private String description;
 //    Attendance
